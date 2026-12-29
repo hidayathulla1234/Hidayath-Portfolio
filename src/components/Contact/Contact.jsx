@@ -58,7 +58,7 @@ function Contact() {
               </div>
               <div>
                 <span className="contact-label">LinkedIn</span>
-                <span className="contact-val">hidayath-shaik</span>
+                <span className="contact-val">www.linkedin.com/in/hidyath-shaik/</span>
               </div>
             </a>
 
