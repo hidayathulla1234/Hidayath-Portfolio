@@ -46,7 +46,7 @@ function Contact() {
             </a>
 
            <a
-  href="https://www.linkedin.com/in/hidyath-shaik/"
+  href="https://www.linkedin.com/in/hidayat-shaik"
   target="_blank"
   rel="noopener noreferrer"
   className="contact-item-card"
@@ -56,7 +56,7 @@ function Contact() {
   </div>
   <div>
     <span className="contact-label">LinkedIn</span>
-    <span className="contact-val">linkedin.com/in/hidyath-shaik</span>
+    <span className="contact-val">linkedin.com/in/hidayat-shaik</span>
   </div>
 </a>
 
