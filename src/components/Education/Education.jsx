@@ -5,14 +5,14 @@ function Education() {
   const educationData = [
     {
       degree: "B.Tech (Hons) — Computer Science Engineering",
-      institution: "Chhattisgarh Swami Vivekanand Technical University (CSVTU)",
+      institution: "Chhattisgarh Swami Vivekanand Technical University (CSVTU), Bhilai, Chhattisgarh",
       duration: "2023 – 2027",
       grade: "CGPA: 8.12 / 10",
       details: "Focusing on artificial intelligence, machine learning algorithms, full stack engineering, advanced data structures, system design, and database architectures."
     },
     {
-      degree: "Higher Secondary — MPC (Maths, Physics, Chemistry)",
-      institution: "Shastra Junior College",
+      degree: "Higher Secondary Education (MPC)",
+      institution: "Shastra Junior College, Andhra Pradesh, India",
       duration: "2020 – 2022",
       grade: "Percentage: 93%",
       details: "Strong foundational curriculum in mathematics, physics, and computational problem-solving."

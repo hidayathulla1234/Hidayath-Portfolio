@@ -27,7 +27,7 @@ function About() {
             <div className="about-block">
               <h3>Professional Summary</h3>
               <p>
-                I am a <strong>B.Tech (Hons) in Computer Science Engineering</strong> student with a passion for designing scalable, end-to-end software solutions. I bridge the gap between intuitive user interfaces, high-performance backend systems, and cutting-edge artificial intelligence.
+                Computer Science Engineering student specializing in <strong>Artificial Intelligence and Machine Learning</strong> with hands-on experience developing machine learning models, AI-powered applications, REST APIs, and backend services using <strong>Python and FastAPI</strong>. Experienced in data processing, Generative AI, LLMs, AI agents, API integration, automation, and model deployment. Research experience at <strong>IIT Tirupati</strong> focused on crop recommendation, crop yield prediction, explainable machine learning, and data-driven decision-support systems.
               </p>
             </div>
 

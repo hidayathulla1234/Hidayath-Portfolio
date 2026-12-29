@@ -5,31 +5,31 @@ function Experience() {
   const experiences = [
     {
       role: "Research Intern",
-      organization: "IIT Tirupati",
-      period: "May 2025 – July 2025",
-      projectTitle: "Explainable Machine Learning-Based Crop Recommendation, Yield Forecasting, and Profitability Assessment",
+      organization: "Indian Institute of Technology Tirupati (IIT Tirupati)",
+      period: "Jan 2026 – Jun 2026",
+      projectTitle: "Explainable Machine Learning for Crop Recommendation & Yield Prediction",
       highlights: [
-        "Agricultural dataset processing and comprehensive data cleaning",
-        "Advanced feature engineering and multidimensional correlation analysis",
-        "Ensemble machine learning models (XGBoost, Random Forest, LightGBM, CatBoost)",
-        "Precise crop recommendation and yield forecasting algorithms",
-        "Agricultural profitability assessment and economic cost modeling",
-        "SHAP (SHapley Additive exPlanations) & PDP model interpretability and explainability",
-        "Production RESTful API and web application development using FastAPI"
+        "Developed machine learning models for crop recommendation and crop yield prediction",
+        "Worked with data processing workflows for machine learning model development and prediction generation",
+        "Designed backend services for data processing, model deployment, and prediction generation",
+        "Contributed to research involving explainable machine learning and data-driven decision-support systems"
       ]
     },
     {
-      role: "AI Engineer",
+      role: "Full-Stack Developer",
       organization: "MPulse Digi AI",
-      period: "2025 – Present",
-      projectTitle: "AI-Powered Automation, MCP Servers & Enterprise LLM Applications",
+      period: "Feb 2025 – July 2025",
+      projectTitle: "Full-Stack E-Learning Platform & Agora AI Video Classroom",
       highlights: [
-        "End-to-end AI-powered application development using Python and FastAPI",
-        "Design and deployment of specialized multi-agent AI assistants",
-        "Model Context Protocol (MCP) server development for tool and database orchestration",
-        "Retrieval-Augmented Generation (RAG) architecture for PDF document chatbots",
-        "Enterprise LLM integration, prompt engineering, and context management",
-        "External REST API integration and automated multi-step workflows"
+        "Developed a full-stack e-learning platform using Node.js, Express, and MongoDB",
+        "Expanded a basic HTML/CSS/JavaScript website into a full-stack application",
+        "Built an Agora-based video classroom with interactive and lecture modes",
+        "Added hand-raise queues, polls, and live captions to the classroom",
+        "Enabled classroom session recording with AWS S3",
+        "Integrated Gemini AI into the video classroom",
+        "Implemented dual-mode video uploads in the LMS using Cloudinary",
+        "Integrated Razorpay for payments, along with Firebase",
+        "Supported deployment using Netlify and Render"
       ]
     }
   ];

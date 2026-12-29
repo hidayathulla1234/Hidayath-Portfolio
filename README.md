@@ -97,6 +97,6 @@ npm run build
 ## 📬 Contact
 
 - **Email**: [haihidayathulla@gmail.com](mailto:haihidayathulla@gmail.com)
-- **LinkedIn**: [https://www.linkedin.com/in/shaik-hidayathulla-9034b12a9](https://www.linkedin.com/in/shaik-hidayathulla-9034b12a9)
+- **LinkedIn**: [https://www.linkedin.com/in/hidayat-shaik](https://www.linkedin.com/in/hidayat-shaik)
 - **GitHub**: [https://github.com/hidayathulla1234](https://github.com/hidayathulla1234)
 - **Phone**: +91 6302805203

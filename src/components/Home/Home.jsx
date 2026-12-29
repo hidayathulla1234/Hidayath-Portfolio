@@ -59,7 +59,7 @@ function Home() {
             </a>
 
             <a
-              href="https://www.linkedin.com/in/shaik-hidayathulla-9034b12a9"
+              href="https://www.linkedin.com/in/hidayat-shaik"
               target="_blank"
               rel="noopener noreferrer"
               className="social-pill"
